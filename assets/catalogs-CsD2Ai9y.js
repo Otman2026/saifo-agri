@@ -1,0 +1,1 @@
+import{I as e,j as t}from"./index-Dhh3bgQC.js";Object.fromEntries(t.map(t=>[t,e(t,`catalog.moroccanReference`)]));function n(t){return e(t,`catalog.moroccanReference`)}function r(e,t){let r=(e??``).trim().toUpperCase();return!r||r===`MA`?null:n(t)}export{r as t};
