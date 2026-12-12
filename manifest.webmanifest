@@ -1,0 +1,75 @@
+{
+  "id": "/saifo-agri/",
+  "name": "نظام إدارة المزرعة - SAIFO AGRI",
+  "short_name": "SAIFO AGRI",
+  "description": "نظام ERP احترافي لإدارة مزارع الأغنام والإنتاج الزراعي",
+  "start_url": "/saifo-agri/dashboard",
+  "scope": "/saifo-agri/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f3d2e",
+  "theme_color": "#0f3d2e",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/saifo-agri/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/saifo-agri/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/saifo-agri/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/saifo-agri/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/saifo-agri/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/saifo-agri/favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "لوحة التحكم",
+      "url": "/saifo-agri/dashboard"
+    },
+    {
+      "name": "الحيوانات",
+      "url": "/saifo-agri/animals"
+    },
+    {
+      "name": "ماسح QR",
+      "url": "/saifo-agri/scanner"
+    },
+    {
+      "name": "الطقس والخرائط",
+      "url": "/saifo-agri/weather-maps"
+    }
+  ]
+}
