@@ -1,0 +1,1 @@
+import{p as e,t}from"./button-P8tF1Fca.js";import{t as n}from"./printer-L4oaUOTV.js";var r=e();function i({title:e,label:i=`طباعة`}){return(0,r.jsxs)(t,{variant:`outline`,size:`sm`,onClick:()=>{if(e){let t=document.querySelector(`.print-title`);t&&(t.textContent=e)}window.print()},className:`gap-2 no-print`,children:[(0,r.jsx)(n,{className:`h-4 w-4`}),` `,i]})}export{i as t};
