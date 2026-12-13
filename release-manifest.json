@@ -1,6 +1,6 @@
 {
   "app": "SAIFO AGRI",
-  "version": "2026.12.13-21",
+  "version": "2026.12.13-22",
   "date": "2026-12-13",
   "platforms": [
     {
@@ -18,7 +18,7 @@
     {
       "id": "desktop-tauri",
       "channel": "Tauri Windows NSIS/MSI artifact",
-      "offline": true,
+      "offline": false,
       "status": "built"
     },
     {

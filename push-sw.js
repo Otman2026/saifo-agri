@@ -13,20 +13,20 @@ self.addEventListener("push", (event) => {
   const title = data.title || "تنبيه من المزرعة";
   const options = {
     body: data.body || "",
-    icon: "/icon-192.png",
-    badge: "/icon-192.png",
+    icon: new URL("icon-192.png", self.registration.scope).href,
+    badge: new URL("icon-192.png", self.registration.scope).href,
     dir: "rtl",
     lang: "ar",
     tag: data.tag || "farm-notification",
     renotify: true,
-    data: { url: data.url || "/notifications" },
+    data: { url: data.url || new URL("notifications", self.registration.scope).href },
   };
   event.waitUntil(self.registration.showNotification(title, options));
 });
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const target = (event.notification.data && event.notification.data.url) || "/notifications";
+  const target = (event.notification.data && event.notification.data.url) || new URL("notifications", self.registration.scope).href;
   event.waitUntil(
     self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clients) => {
       for (const client of clients) {
