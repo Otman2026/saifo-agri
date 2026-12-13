@@ -1,0 +1,1 @@
+import{n as e,t}from"./ext-lib-DmZEEaBC.js";var n=`2026.12.12-17`;`${n}`;function r(r=`ar`){return e(r,t,`lib.appVersion.label`,{version:n})}export{r as n,n as t};
