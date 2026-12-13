@@ -1,0 +1,1 @@
+import{c as e}from"./local-accounts-tSefmxVL.js";import{Yt as t,nt as n}from"./index-CW4r1Xx7.js";async function r(e){try{let{data:n,error:r}=await t.rpc(`account_owner`,{_uid:e});if(!r&&typeof n==`string`&&n)return n}catch{}return e}function i(){try{let t=e();if(t?.localId)return t.localId;let r=n();if(r?.id)return r.id}catch{}return`anonymous`}export{r as n,i as t};
