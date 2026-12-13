@@ -1,0 +1,1 @@
+import{a as e,c as t}from"./db-CLQ6bGW8.js";async function n(n,r){try{return await e().catch(()=>null)===r?(await t.rowTable(n).filter(e=>!e._deleted).toArray()).map(e=>e.data):[]}catch{return[]}}export{n as readMirroredRows};
