@@ -1,43 +1,43 @@
 {
   "app": "SAIFO AGRI",
-  "version": "2026.12.14-45",
+  "version": "2026.12.14-48",
   "date": "2026-12-14",
   "platforms": [
     {
       "id": "web-lovable",
       "channel": "https://ovate-agri-suite.lovable.app",
       "offline": true,
-      "status": "published"
+      "status": "pending"
     },
     {
       "id": "web-pages",
       "channel": "https://otman2026.github.io/saifo-agri/",
       "offline": true,
-      "status": "published"
+      "status": "pending"
     },
     {
       "id": "desktop-tauri",
       "channel": "Tauri Windows NSIS/MSI artifact",
       "offline": false,
-      "status": "built"
+      "status": "pending"
     },
     {
       "id": "phone-pwa",
       "channel": "Installable PWA (Android/iOS browser)",
       "offline": true,
-      "status": "published"
+      "status": "pending"
     },
     {
       "id": "offline-desktop",
       "channel": "Installed PWA / Tauri, same build",
       "offline": true,
-      "status": "published"
+      "status": "pending"
     },
     {
       "id": "offline-phone",
       "channel": "Installed PWA, same build",
       "offline": true,
-      "status": "published"
+      "status": "pending"
     }
   ]
 }
