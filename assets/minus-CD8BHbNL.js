@@ -1,0 +1,1 @@
+import{u as e}from"./button-Cq9zsQXY.js";var t=e(`minus`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}]]);export{t};
