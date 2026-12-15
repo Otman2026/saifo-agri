@@ -1,0 +1,1 @@
+import{p as e}from"./button-P8tF1Fca.js";import{pt as t}from"./index-B72C-gI_.js";import{n,t as r}from"./static-hosting-I7tDXM_v.js";var i=e();function a(){let{settings:e}=t();return r()?(0,i.jsx)(`p`,{className:`mb-4 rounded-md border border-amber-500/50 bg-amber-500/10 p-3 text-sm`,role:`note`,children:n(e.language)}):null}export{a as t};
