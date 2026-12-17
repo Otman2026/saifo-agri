@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BNE62B5i.js";import{Xn as t}from"./index-BfKqYvFJ.js";var n=e();function r(){return(0,n.jsx)(t,{to:`/appearance-studio`,search:{tab:`designer`},replace:!0})}export{r as component};
