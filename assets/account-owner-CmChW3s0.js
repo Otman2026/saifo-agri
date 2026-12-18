@@ -1,0 +1,1 @@
+import{n as e}from"./client-CxRAS2_k.js";import{At as t,Jt as n}from"./index-494MqvI0.js";async function r(t){try{let{data:n,error:r}=await e.rpc(`account_owner`,{_uid:t});if(!r&&typeof n==`string`&&n)return n}catch{}return t}function i(){try{let e=n();if(e?.localId)return e.localId;let r=t();if(r?.id)return r.id}catch{}return`anonymous`}export{r as n,i as t};
