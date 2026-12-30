@@ -1,0 +1,1 @@
+import{Vt as e}from"./dialog-BAkknHJL.js";import{i as t}from"./document-number-io-BnEgXKGq.js";function n(n){return e({queryKey:[`document-numbers`,n],queryFn:()=>t(n),staleTime:3e4}).data??new Map}function r(e,t,n){return e.get(t)||String(n??``).trim()||`—`}export{n,r as t};
