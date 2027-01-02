@@ -1,1 +1,0 @@
-import{n as e,t}from"./auth-middleware-DRwh_Tpd.js";import{er as n}from"./index-CAJXd0x7.js";var r=e({method:`POST`}).middleware([t]).handler(n(`bd25662870c8a0a5ba73e17fdb8fe7b6304a68f603098b240c26278c22a2b23c`));e({method:`POST`}).middleware([t]).handler(n(`d9f7555d72aa37a68cd1485db80ab3f01a7638b17ca5c7da9a725759818a92b1`));export{r as requestOfflineLicenseToken};
