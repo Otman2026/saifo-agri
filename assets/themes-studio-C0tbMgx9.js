@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BNE62B5i.js";import{t}from"./app-layout-DAdMkvRW.js";import{t as n}from"./themes-studio-5PCTuSp1.js";var r=e();function i(){return(0,r.jsx)(t,{title:`THEMES STUDIO – FUTURISTIC 3D/4D EXPERIENCE`,children:(0,r.jsx)(n,{})})}export{i as component};
